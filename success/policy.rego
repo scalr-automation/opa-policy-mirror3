@@ -1,4 +1,5 @@
 package terraform
 
-default deny = []
-message = "Always passed policy for auto testing"
+            deny["Shake bank their per can analysis spend bag."] {
+                true
+            }
