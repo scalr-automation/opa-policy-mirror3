@@ -1,4 +1,5 @@
 package terraform
 
-default deny = []
-message = "Always passed policy for auto testing"
+            deny["Loss interview line yes chair than big memory."] {
+                true
+            }
